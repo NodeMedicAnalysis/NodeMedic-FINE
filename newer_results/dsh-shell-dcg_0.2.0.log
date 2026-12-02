@@ -1,0 +1,85 @@
+WARNING: The requested image's platform (linux/amd64) does not match the detected host platform (linux/arm64/v8) and no specific platform was requested
+[32mdebug:[39m The log level is set to debug
+[32mdebug:[39m The raw options were:
+[32mdebug:[39m {
+  cache: [33mtrue[39m,
+  inference: [33mtrue[39m,
+  enumerator: [33mtrue[39m,
+  enumeratorTemplates: [33mtrue[39m,
+  mode: [32m'full'[39m,
+  logLevel: [32m'debug'[39m,
+  cacheDir: [32m'packageData'[39m,
+  outputDir: [32m'analysisArtifacts'[39m,
+  tmpDir: [32m'/tmp/'[39m,
+  z3Path: [32m'/nodetaint/z3/bin/z3'[39m,
+  fresh: [33mtrue[39m,
+  package: [32m'dsh-shell-dcg@0.2.0'[39m,
+  startIndex: [32m'0'[39m,
+  endIndex: [32m'1'[39m,
+  minNumDeps: [32m'10'[39m,
+  minDepth: [32m'-1'[39m,
+  requireSinkHit: [33mtrue[39m,
+  policies: [32m'object:precise,string:precise,array:precise'[39m
+}
+[32mdebug:[39m The package list bound is "lower" with range: Some(0)-Some(1)
+[32mdebug:[39m The cache directory is: /nodetaint/packageData
+[32mdebug:[39m The output directory is: /nodetaint/analysisArtifacts
+[32mdebug:[39m The tmp directory is: /tmp
+[32mdebug:[39m Fresh flag is set to true
+[32mdebug:[39m Cache flag is set to true
+[32mdebug:[39m Mode is set to full
+[32mdebug:[39m Only-cache-included is set to false
+[32mdebug:[39m Auto-no-instrument: min-num-deps is set to Some(10)
+[32mdebug:[39m Auto-no-instrument: min-depth is set to Some(-1)
+[32mdebug:[39m Taint policies: Some(object:precise,string:precise,array:precise)
+[32mdebug:[39m Require sink hit?: true
+[32mdebug:[39m Fail on output error?: false
+[32mdebug:[39m Fail on non-zero exit?: false
+[32mdebug:[39m Use baseline instead of fuzzer?: false
+[32mdebug:[39m Use object reconstruction during fuzzing?: true
+[32mdebug:[39m Use only strings when fuzzing?: false
+[32mdebug:[39m Use mix fuzzing?: false
+[32mdebug:[39m Restart fuzzer 3 times during analysis: false
+[32mdebug:[39m Convert potential to string first: false
+[32mdebug:[39m Use honeyobjects?: false
+[32mdebug:[39m Use inference for exploit synthesis?: true
+[32mdebug:[39m Use enumerator for exploit synthesis?: true
+[32mdebug:[39m Use enumerator templates for exploit synthesis?: true
+[32mdebug:[39m Use polyglot ACI payload for exploit synthesis?: false
+[32mdebug:[39m Use polyglot ACE payload for exploit synthesis?: false
+[32mdebug:[39m Only consider strings in exploit synthesis?: false
+[32mdebug:[39m Solving time for SMT solver (seconds): 10
+[32minfo:[39m Gathering 1 packages with a lower bound of 0 downloads
+[32minfo:[39m Overwriting existing filtered package list...
+[32minfo:[39m Getting package list...
+[32minfo:[39m Analysis only; analyzing package dsh-shell-dcg@0.2.0
+[32minfo:[39m Gathering from package list index 0 to 0
+[32minfo:[39m Testing package at index 0: dsh-shell-dcg@0.2.0
+[32mdebug:[39m Executing 16 tasks...
+[32mdebug:[39m Executing task 1 of 16: downloadCount
+[32mdebug:[39m [Step][downloadCount]: Check download count
+[32mdebug:[39m [Step][downloadCount]: Skipping check because target is 0
+[32mdebug:[39m [Step][downloadCount]: Complete
+[32mdebug:[39m Executing task 2 of 16: setupPackage
+[32mdebug:[39m [Step][setupPackage]: Setup package environment
+[32mdebug:[39m Downloading package https://registry.npmjs.org/dsh-shell-dcg/-/dsh-shell-dcg-0.2.0.tgz...
+[32mdebug:[39m Extracted package dsh-shell-dcg@0.2.0 from [object Object]
+[32mdebug:[39m Package path is: /nodetaint/packageData/dsh-shell-dcg/node_modules/dsh-shell-dcg
+[32mdebug:[39m [Step][setupPackage]: Get and set package version
+[32mdebug:[39m [Step][setupPackage]: Complete
+[32mdebug:[39m Executing task 3 of 16: filterByMain
+[32mdebug:[39m [Step][filterByMain]: Check for main
+[32mdebug:[39m Filter: Manifest has main
+[32mdebug:[39m [Step][filterByMain]: Complete
+[32mdebug:[39m Executing task 4 of 16: filterBrowserAPIs
+[32mdebug:[39m [Step][filterBrowserAPIs]: Ensure no browser APIs are used
+[32mdebug:[39m Filter: Package has APIs: window.,document.
+[32mdebug:[39m [Step][filterBrowserAPIs]: ResultError(Package has browser APIs: window.)
+[32minfo:[39m Stopping pipeline at task filterBrowserAPIs
+[32mdebug:[39m Pipeline complete
+[32mdebug:[39m Included package: Pipeline stopped at filterByMain
+[32mdebug:[39m Cleaning Jalangi-generated files at /nodetaint/packageData/dsh-shell-dcg/node_modules/dsh-shell-dcg
+[32mdebug:[39m Target count of 1 packages has been met
+[32minfo:[39m List has 1 packages
+[32minfo:[39m Done with analysis
+{"rows":[{"id":"dsh-shell-dcg","index":0,"version":"0.2.0","downloadCount":"","packagePath":"/nodetaint/packageData/dsh-shell-dcg/node_modules/dsh-shell-dcg","hasMain":true,"browserAPIs":["window."],"sinks":"","sinksHit":"","entryPoints":"","treeMetadata":"","sinkType":"","synthesisResult":"","candidateExploit":"","exploitResults":"","taskResults":{"downloadCount":{"status":"Continue","time":0},"setupPackage":{"status":"Continue","time":384},"filterByMain":{"status":"Continue","time":0},"filterBrowserAPIs":{"status":"Abort","time":83,"result":{"errorType":"ResultError","result":"Package has browser APIs: window."}}}}]}

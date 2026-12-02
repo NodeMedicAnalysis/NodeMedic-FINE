@@ -1,0 +1,233 @@
+WARNING: The requested image's platform (linux/amd64) does not match the detected host platform (linux/arm64/v8) and no specific platform was requested
+[32mdebug:[39m The log level is set to debug
+[32mdebug:[39m The raw options were:
+[32mdebug:[39m {
+  cache: [33mtrue[39m,
+  inference: [33mtrue[39m,
+  enumerator: [33mtrue[39m,
+  enumeratorTemplates: [33mtrue[39m,
+  mode: [32m'full'[39m,
+  logLevel: [32m'debug'[39m,
+  cacheDir: [32m'packageData'[39m,
+  outputDir: [32m'analysisArtifacts'[39m,
+  tmpDir: [32m'/tmp/'[39m,
+  z3Path: [32m'/nodetaint/z3/bin/z3'[39m,
+  fresh: [33mtrue[39m,
+  package: [32m'eta@4.6.1'[39m,
+  startIndex: [32m'0'[39m,
+  endIndex: [32m'1'[39m,
+  minNumDeps: [32m'10'[39m,
+  minDepth: [32m'-1'[39m,
+  requireSinkHit: [33mtrue[39m,
+  policies: [32m'object:precise,string:precise,array:precise'[39m
+}
+[32mdebug:[39m The package list bound is "lower" with range: Some(0)-Some(1)
+[32mdebug:[39m The cache directory is: /nodetaint/packageData
+[32mdebug:[39m The output directory is: /nodetaint/analysisArtifacts
+[32mdebug:[39m The tmp directory is: /tmp
+[32mdebug:[39m Fresh flag is set to true
+[32mdebug:[39m Cache flag is set to true
+[32mdebug:[39m Mode is set to full
+[32mdebug:[39m Only-cache-included is set to false
+[32mdebug:[39m Auto-no-instrument: min-num-deps is set to Some(10)
+[32mdebug:[39m Auto-no-instrument: min-depth is set to Some(-1)
+[32mdebug:[39m Taint policies: Some(object:precise,string:precise,array:precise)
+[32mdebug:[39m Require sink hit?: true
+[32mdebug:[39m Fail on output error?: false
+[32mdebug:[39m Fail on non-zero exit?: false
+[32mdebug:[39m Use baseline instead of fuzzer?: false
+[32mdebug:[39m Use object reconstruction during fuzzing?: true
+[32mdebug:[39m Use only strings when fuzzing?: false
+[32mdebug:[39m Use mix fuzzing?: false
+[32mdebug:[39m Restart fuzzer 3 times during analysis: false
+[32mdebug:[39m Convert potential to string first: false
+[32mdebug:[39m Use honeyobjects?: false
+[32mdebug:[39m Use inference for exploit synthesis?: true
+[32mdebug:[39m Use enumerator for exploit synthesis?: true
+[32mdebug:[39m Use enumerator templates for exploit synthesis?: true
+[32mdebug:[39m Use polyglot ACI payload for exploit synthesis?: false
+[32mdebug:[39m Use polyglot ACE payload for exploit synthesis?: false
+[32mdebug:[39m Only consider strings in exploit synthesis?: false
+[32mdebug:[39m Solving time for SMT solver (seconds): 10
+[32minfo:[39m Gathering 1 packages with a lower bound of 0 downloads
+[32minfo:[39m Overwriting existing filtered package list...
+[32minfo:[39m Getting package list...
+[32minfo:[39m Analysis only; analyzing package eta@4.6.1
+[32minfo:[39m Gathering from package list index 0 to 0
+[32minfo:[39m Testing package at index 0: eta@4.6.1
+[32mdebug:[39m Executing 16 tasks...
+[32mdebug:[39m Executing task 1 of 16: downloadCount
+[32mdebug:[39m [Step][downloadCount]: Check download count
+[32mdebug:[39m [Step][downloadCount]: Skipping check because target is 0
+[32mdebug:[39m [Step][downloadCount]: Complete
+[32mdebug:[39m Executing task 2 of 16: setupPackage
+[32mdebug:[39m [Step][setupPackage]: Setup package environment
+[32mdebug:[39m Downloading package https://registry.npmjs.org/eta/-/eta-4.6.1.tgz...
+[32mdebug:[39m Extracted package eta@4.6.1 from [object Object]
+[32mdebug:[39m Package path is: /nodetaint/packageData/eta/node_modules/eta
+[32mdebug:[39m [Step][setupPackage]: Get and set package version
+[32mdebug:[39m [Step][setupPackage]: Complete
+[32mdebug:[39m Executing task 3 of 16: filterByMain
+[32mdebug:[39m [Step][filterByMain]: Check for main
+[32mdebug:[39m Filter: Manifest has main
+[32mdebug:[39m [Step][filterByMain]: Complete
+[32mdebug:[39m Executing task 4 of 16: filterBrowserAPIs
+[32mdebug:[39m [Step][filterBrowserAPIs]: Ensure no browser APIs are used
+[32mdebug:[39m Filter: Package has APIs: window.,document.
+[32mdebug:[39m [Step][filterBrowserAPIs]: Complete
+[32mdebug:[39m Executing task 5 of 16: filterSinks
+[32mdebug:[39m [Step][filterSinks]: Check for presence of sinks
+[32mdebug:[39m Filter: Package has APIs: child_process,eval(,exec(,execSync(,new Function(,spawn(,spawnSync(,execFile(,execFileSync(,runInNewContext(,runInContext(,runInThisContext(
+[32mdebug:[39m [Step][filterSinks]: Complete
+[32mdebug:[39m Executing task 6 of 16: setupDependencies
+[32mdebug:[39m [Step][setupDependencies]: Setup package dependencies
+[32mdebug:[39m Installing package dependencies: npm i /nodetaint/packageData/eta/node_modules/eta
+[32mdebug:[39m [Step][setupDependencies]: ProcessError(ExitNonZero, 
+> eta@4.6.1 prepare
+> npm run build
+
+
+> eta@4.6.1 build
+> tsdown
+
+npm WARN EBADENGINE Unsupported engine {
+npm WARN EBADENGINE   package: 'eta@4.6.1',
+npm WARN EBADENGINE   required: { node: '>=20' },
+npm WARN EBADENGINE   current: { node: 'v15.5.0', npm: '7.3.0' }
+npm WARN EBADENGINE }
+npm WARN EBADENGINE Unsupported engine {
+npm WARN EBADENGINE   package: 'vitest@4.0.8',
+npm WARN EBADENGINE   required: { node: '^20.0.0 || ^22.0.0 || >=24.0.0' },
+npm WARN EBADENGINE   current: { node: 'v15.5.0', npm: '7.3.0' }
+npm WARN EBADENGINE }
+npm WARN EBADENGINE Unsupported engine {
+npm WARN EBADENGINE   package: 'size-limit@11.2.0',
+npm WARN EBADENGINE   required: { node: '^18.0.0 || >=20.0.0' },
+npm WARN EBADENGINE   current: { node: 'v15.5.0', npm: '7.3.0' }
+npm WARN EBADENGINE }
+npm WARN EBADENGINE Unsupported engine {
+npm WARN EBADENGINE   package: 'tsdown@0.16.8',
+npm WARN EBADENGINE   required: { node: '>=20.19.0' },
+npm WARN EBADENGINE   current: { node: 'v15.5.0', npm: '7.3.0' }
+npm WARN EBADENGINE }
+npm WARN EBADENGINE Unsupported engine {
+npm WARN EBADENGINE   package: '@size-limit/esbuild@11.2.0',
+npm WARN EBADENGINE   required: { node: '^18.0.0 || >=20.0.0' },
+npm WARN EBADENGINE   current: { node: 'v15.5.0', npm: '7.3.0' }
+npm WARN EBADENGINE }
+npm WARN EBADENGINE Unsupported engine {
+npm WARN EBADENGINE   package: '@size-limit/file@11.2.0',
+npm WARN EBADENGINE   required: { node: '^18.0.0 || >=20.0.0' },
+npm WARN EBADENGINE   current: { node: 'v15.5.0', npm: '7.3.0' }
+npm WARN EBADENGINE }
+npm WARN EBADENGINE Unsupported engine {
+npm WARN EBADENGINE   package: 'esbuild@0.25.12',
+npm WARN EBADENGINE   required: { node: '>=18' },
+npm WARN EBADENGINE   current: { node: 'v15.5.0', npm: '7.3.0' }
+npm WARN EBADENGINE }
+npm WARN EBADENGINE Unsupported engine {
+npm WARN EBADENGINE   package: 'nanoid@5.1.16',
+npm WARN EBADENGINE   required: { node: '^18 || >=20' },
+npm WARN EBADENGINE   current: { node: 'v15.5.0', npm: '7.3.0' }
+npm WARN EBADENGINE }
+npm WARN EBADENGINE Unsupported engine {
+npm WARN EBADENGINE   package: 'node-releases@2.0.67',
+npm WARN EBADENGINE   required: { node: '>=18' },
+npm WARN EBADENGINE   current: { node: 'v15.5.0', npm: '7.3.0' }
+npm WARN EBADENGINE }
+npm WARN EBADENGINE Unsupported engine {
+npm WARN EBADENGINE   package: 'chokidar@5.0.0',
+npm WARN EBADENGINE   required: { node: '>= 20.19.0' },
+npm WARN EBADENGINE   current: { node: 'v15.5.0', npm: '7.3.0' }
+npm WARN EBADENGINE }
+npm WARN EBADENGINE Unsupported engine {
+npm WARN EBADENGINE   package: 'rolldown@1.0.0-beta.52',
+npm WARN EBADENGINE   required: { node: '^20.19.0 || >=22.12.0' },
+npm WARN EBADENGINE   current: { node: 'v15.5.0', npm: '7.3.0' }
+npm WARN EBADENGINE }
+npm WARN EBADENGINE Unsupported engine {
+npm WARN EBADENGINE   package: 'rolldown-plugin-dts@0.18.4',
+npm WARN EBADENGINE   required: { node: '>=20.19.0' },
+npm WARN EBADENGINE   current: { node: 'v15.5.0', npm: '7.3.0' }
+npm WARN EBADENGINE }
+npm WARN EBADENGINE Unsupported engine {
+npm WARN EBADENGINE   package: 'tinyexec@1.4.0',
+npm WARN EBADENGINE   required: { node: '>=18' },
+npm WARN EBADENGINE   current: { node: 'v15.5.0', npm: '7.3.0' }
+npm WARN EBADENGINE }
+npm WARN EBADENGINE Unsupported engine {
+npm WARN EBADENGINE   package: 'unrun@0.2.39',
+npm WARN EBADENGINE   required: { node: '>=20.19.0' },
+npm WARN EBADENGINE   current: { node: 'v15.5.0', npm: '7.3.0' }
+npm WARN EBADENGINE }
+npm WARN EBADENGINE Unsupported engine {
+npm WARN EBADENGINE   package: 'ast-kit@2.2.0',
+npm WARN EBADENGINE   required: { node: '>=20.19.0' },
+npm WARN EBADENGINE   current: { node: 'v15.5.0', npm: '7.3.0' }
+npm WARN EBADENGINE }
+npm WARN EBADENGINE Unsupported engine {
+npm WARN EBADENGINE   package: 'dts-resolver@2.1.3',
+npm WARN EBADENGINE   required: { node: '>=20.19.0' },
+npm WARN EBADENGINE   current: { node: 'v15.5.0', npm: '7.3.0' }
+npm WARN EBADENGINE }
+npm WARN EBADENGINE Unsupported engine {
+npm WARN EBADENGINE   package: 'rolldown@1.0.0-rc.17',
+npm WARN EBADENGINE   required: { node: '^20.19.0 || >=22.12.0' },
+npm WARN EBADENGINE   current: { node: 'v15.5.0', npm: '7.3.0' }
+npm WARN EBADENGINE }
+npm WARN EBADENGINE Unsupported engine {
+npm WARN EBADENGINE   package: 'vite@7.3.8',
+npm WARN EBADENGINE   required: { node: '^20.19.0 || >=22.12.0' },
+npm WARN EBADENGINE   current: { node: 'v15.5.0', npm: '7.3.0' }
+npm WARN EBADENGINE }
+npm WARN EBADENGINE Unsupported engine {
+npm WARN EBADENGINE   package: 'chai@6.3.0',
+npm WARN EBADENGINE   required: { node: '>=18' },
+npm WARN EBADENGINE   current: { node: 'v15.5.0', npm: '7.3.0' }
+npm WARN EBADENGINE }
+npm WARN EBADENGINE Unsupported engine {
+npm WARN EBADENGINE   package: 'esbuild@0.28.2',
+npm WARN EBADENGINE   required: { node: '>=18' },
+npm WARN EBADENGINE   current: { node: 'v15.5.0', npm: '7.3.0' }
+npm WARN EBADENGINE }
+npm WARN EBADENGINE Unsupported engine {
+npm WARN EBADENGINE   package: 'rollup@4.69.2',
+npm WARN EBADENGINE   required: { npm: '>=8.0.0', node: '>=18.0.0' },
+npm WARN EBADENGINE   current: { node: 'v15.5.0', npm: '7.3.0' }
+npm WARN EBADENGINE }
+npm WARN EBADENGINE Unsupported engine {
+npm WARN EBADENGINE   package: 'readdirp@5.1.1',
+npm WARN EBADENGINE   required: { node: '>= 20.19.0' },
+npm WARN EBADENGINE   current: { node: 'v15.5.0', npm: '7.3.0' }
+npm WARN EBADENGINE }
+file:///nodetaint/packageData/eta/node_modules/eta/node_modules/rolldown/dist/shared/rolldown-build-D2CkFbcq.mjs:8
+import { styleText } from "node:util";
+         ^^^^^^^^^
+SyntaxError: The requested module 'node:util' does not provide an export named 'styleText'
+    at ModuleJob._instantiate (node:internal/modules/esm/module_job:104:21)
+    at async ModuleJob.run (node:internal/modules/esm/module_job:149:5)
+    at async Loader.import (node:internal/modules/esm/loader:166:24)
+    at async Object.loadESM (node:internal/process/esm_loader:68:5)
+npm ERR! code 1
+npm ERR! path /nodetaint/packageData/eta/node_modules/eta
+npm ERR! command failed
+npm ERR! command sh -c tsdown
+
+npm ERR! A complete log of this run can be found in:
+npm ERR!     /root/.npm/_logs/2026-12-02T10_11_11_857Z-debug.log
+npm ERR! code 1
+npm ERR! path /nodetaint/packageData/eta/node_modules/eta
+npm ERR! command failed
+npm ERR! command sh -c npm run build
+
+npm ERR! A complete log of this run can be found in:
+npm ERR!     /root/.npm/_logs/2026-12-02T10_11_11_903Z-debug.log
+)
+[32minfo:[39m Stopping pipeline at task setupDependencies
+[32mdebug:[39m Pipeline complete
+[32mdebug:[39m Included package: Pipeline stopped at filterSinks
+[32mdebug:[39m Cleaning Jalangi-generated files at /nodetaint/packageData/eta/node_modules/eta
+[32mdebug:[39m Target count of 1 packages has been met
+[32minfo:[39m List has 1 packages
+[32minfo:[39m Done with analysis
+{"rows":[{"id":"eta","index":0,"version":"4.6.1","downloadCount":"","packagePath":"/nodetaint/packageData/eta/node_modules/eta","hasMain":true,"browserAPIs":[],"sinks":["exec("],"sinksHit":"","entryPoints":"","treeMetadata":"","sinkType":"","synthesisResult":"","candidateExploit":"","exploitResults":"","taskResults":{"downloadCount":{"status":"Continue","time":0},"setupPackage":{"status":"Continue","time":269},"filterByMain":{"status":"Continue","time":0},"filterBrowserAPIs":{"status":"Continue","time":67},"filterSinks":{"status":"Continue","time":380},"setupDependencies":{"status":"Abort","time":27717,"result":{"errorType":"ProcessError","status":"ExitNonZero","output":"\n> eta@4.6.1 prepare\n> npm run build\n\n\n> eta@4.6.1 build\n> tsdown\n\nnpm WARN EBADENGINE Unsupported engine {\nnpm WARN EBADENGINE   package: 'eta@4.6.1',\nnpm WARN EBADENGINE   required: { node: '>=20' },\nnpm WARN EBADENGINE   current: { node: 'v15.5.0', npm: '7.3.0' }\nnpm WARN EBADENGINE }\nnpm WARN EBADENGINE Unsupported engine {\nnpm WARN EBADENGINE   package: 'vitest@4.0.8',\nnpm WARN EBADENGINE   required: { node: '^20.0.0 || ^22.0.0 || >=24.0.0' },\nnpm WARN EBADENGINE   current: { node: 'v15.5.0', npm: '7.3.0' }\nnpm WARN EBADENGINE }\nnpm WARN EBADENGINE Unsupported engine {\nnpm WARN EBADENGINE   package: 'size-limit@11.2.0',\nnpm WARN EBADENGINE   required: { node: '^18.0.0 || >=20.0.0' },\nnpm WARN EBADENGINE   current: { node: 'v15.5.0', npm: '7.3.0' }\nnpm WARN EBADENGINE }\nnpm WARN EBADENGINE Unsupported engine {\nnpm WARN EBADENGINE   package: 'tsdown@0.16.8',\nnpm WARN EBADENGINE   required: { node: '>=20.19.0' },\nnpm WARN EBADENGINE   current: { node: 'v15.5.0', npm: '7.3.0' }\nnpm WARN EBADENGINE }\nnpm WARN EBADENGINE Unsupported engine {\nnpm WARN EBADENGINE   package: '@size-limit/esbuild@11.2.0',\nnpm WARN EBADENGINE   required: { node: '^18.0.0 || >=20.0.0' },\nnpm WARN EBADENGINE   current: { node: 'v15.5.0', npm: '7.3.0' }\nnpm WARN EBADENGINE }\nnpm WARN EBADENGINE Unsupported engine {\nnpm WARN EBADENGINE   package: '@size-limit/file@11.2.0',\nnpm WARN EBADENGINE   required: { node: '^18.0.0 || >=20.0.0' },\nnpm WARN EBADENGINE   current: { node: 'v15.5.0', npm: '7.3.0' }\nnpm WARN EBADENGINE }\nnpm WARN EBADENGINE Unsupported engine {\nnpm WARN EBADENGINE   package: 'esbuild@0.25.12',\nnpm WARN EBADENGINE   required: { node: '>=18' },\nnpm WARN EBADENGINE   current: { node: 'v15.5.0', npm: '7.3.0' }\nnpm WARN EBADENGINE }\nnpm WARN EBADENGINE Unsupported engine {\nnpm WARN EBADENGINE   package: 'nanoid@5.1.16',\nnpm WARN EBADENGINE   required: { node: '^18 || >=20' },\nnpm WARN EBADENGINE   current: { node: 'v15.5.0', npm: '7.3.0' }\nnpm WARN EBADENGINE }\nnpm WARN EBADENGINE Unsupported engine {\nnpm WARN EBADENGINE   package: 'node-releases@2.0.67',\nnpm WARN EBADENGINE   required: { node: '>=18' },\nnpm WARN EBADENGINE   current: { node: 'v15.5.0', npm: '7.3.0' }\nnpm WARN EBADENGINE }\nnpm WARN EBADENGINE Unsupported engine {\nnpm WARN EBADENGINE   package: 'chokidar@5.0.0',\nnpm WARN EBADENGINE   required: { node: '>= 20.19.0' },\nnpm WARN EBADENGINE   current: { node: 'v15.5.0', npm: '7.3.0' }\nnpm WARN EBADENGINE }\nnpm WARN EBADENGINE Unsupported engine {\nnpm WARN EBADENGINE   package: 'rolldown@1.0.0-beta.52',\nnpm WARN EBADENGINE   required: { node: '^20.19.0 || >=22.12.0' },\nnpm WARN EBADENGINE   current: { node: 'v15.5.0', npm: '7.3.0' }\nnpm WARN EBADENGINE }\nnpm WARN EBADENGINE Unsupported engine {\nnpm WARN EBADENGINE   package: 'rolldown-plugin-dts@0.18.4',\nnpm WARN EBADENGINE   required: { node: '>=20.19.0' },\nnpm WARN EBADENGINE   current: { node: 'v15.5.0', npm: '7.3.0' }\nnpm WARN EBADENGINE }\nnpm WARN EBADENGINE Unsupported engine {\nnpm WARN EBADENGINE   package: 'tinyexec@1.4.0',\nnpm WARN EBADENGINE   required: { node: '>=18' },\nnpm WARN EBADENGINE   current: { node: 'v15.5.0', npm: '7.3.0' }\nnpm WARN EBADENGINE }\nnpm WARN EBADENGINE Unsupported engine {\nnpm WARN EBADENGINE   package: 'unrun@0.2.39',\nnpm WARN EBADENGINE   required: { node: '>=20.19.0' },\nnpm WARN EBADENGINE   current: { node: 'v15.5.0', npm: '7.3.0' }\nnpm WARN EBADENGINE }\nnpm WARN EBADENGINE Unsupported engine {\nnpm WARN EBADENGINE   package: 'ast-kit@2.2.0',\nnpm WARN EBADENGINE   required: { node: '>=20.19.0' },\nnpm WARN EBADENGINE   current: { node: 'v15.5.0', npm: '7.3.0' }\nnpm WARN EBADENGINE }\nnpm WARN EBADENGINE Unsupported engine {\nnpm WARN EBADENGINE   package: 'dts-resolver@2.1.3',\nnpm WARN EBADENGINE   required: { node: '>=20.19.0' },\nnpm WARN EBADENGINE   current: { node: 'v15.5.0', npm: '7.3.0' }\nnpm WARN EBADENGINE }\nnpm WARN EBADENGINE Unsupported engine {\nnpm WARN EBADENGINE   package: 'rolldown@1.0.0-rc.17',\nnpm WARN EBADENGINE   required: { node: '^20.19.0 || >=22.12.0' },\nnpm WARN EBADENGINE   current: { node: 'v15.5.0', npm: '7.3.0' }\nnpm WARN EBADENGINE }\nnpm WARN EBADENGINE Unsupported engine {\nnpm WARN EBADENGINE   package: 'vite@7.3.8',\nnpm WARN EBADENGINE   required: { node: '^20.19.0 || >=22.12.0' },\nnpm WARN EBADENGINE   current: { node: 'v15.5.0', npm: '7.3.0' }\nnpm WARN EBADENGINE }\nnpm WARN EBADENGINE Unsupported engine {\nnpm WARN EBADENGINE   package: 'chai@6.3.0',\nnpm WARN EBADENGINE   required: { node: '>=18' },\nnpm WARN EBADENGINE   current: { node: 'v15.5.0', npm: '7.3.0' }\nnpm WARN EBADENGINE }\nnpm WARN EBADENGINE Unsupported engine {\nnpm WARN EBADENGINE   package: 'esbuild@0.28.2',\nnpm WARN EBADENGINE   required: { node: '>=18' },\nnpm WARN EBADENGINE   current: { node: 'v15.5.0', npm: '7.3.0' }\nnpm WARN EBADENGINE }\nnpm WARN EBADENGINE Unsupported engine {\nnpm WARN EBADENGINE   package: 'rollup@4.69.2',\nnpm WARN EBADENGINE   required: { npm: '>=8.0.0', node: '>=18.0.0' },\nnpm WARN EBADENGINE   current: { node: 'v15.5.0', npm: '7.3.0' }\nnpm WARN EBADENGINE }\nnpm WARN EBADENGINE Unsupported engine {\nnpm WARN EBADENGINE   package: 'readdirp@5.1.1',\nnpm WARN EBADENGINE   required: { node: '>= 20.19.0' },\nnpm WARN EBADENGINE   current: { node: 'v15.5.0', npm: '7.3.0' }\nnpm WARN EBADENGINE }\nfile:///nodetaint/packageData/eta/node_modules/eta/node_modules/rolldown/dist/shared/rolldown-build-D2CkFbcq.mjs:8\nimport { styleText } from \"node:util\";\n         ^^^^^^^^^\nSyntaxError: The requested module 'node:util' does not provide an export named 'styleText'\n    at ModuleJob._instantiate (node:internal/modules/esm/module_job:104:21)\n    at async ModuleJob.run (node:internal/modules/esm/module_job:149:5)\n    at async Loader.import (node:internal/modules/esm/loader:166:24)\n    at async Object.loadESM (node:internal/process/esm_loader:68:5)\nnpm ERR! code 1\nnpm ERR! path /nodetaint/packageData/eta/node_modules/eta\nnpm ERR! command failed\nnpm ERR! command sh -c tsdown\n\nnpm ERR! A complete log of this run can be found in:\nnpm ERR!     /root/.npm/_logs/2026-12-02T10_11_11_857Z-debug.log\nnpm ERR! code 1\nnpm ERR! path /nodetaint/packageData/eta/node_modules/eta\nnpm ERR! command failed\nnpm ERR! command sh -c npm run build\n\nnpm ERR! A complete log of this run can be found in:\nnpm ERR!     /root/.npm/_logs/2026-12-02T10_11_11_903Z-debug.log\n"}}}}]}

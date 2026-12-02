@@ -1,0 +1,243 @@
+WARNING: The requested image's platform (linux/amd64) does not match the detected host platform (linux/arm64/v8) and no specific platform was requested
+[32mdebug:[39m The log level is set to debug
+[32mdebug:[39m The raw options were:
+[32mdebug:[39m {
+  cache: [33mtrue[39m,
+  inference: [33mtrue[39m,
+  enumerator: [33mtrue[39m,
+  enumeratorTemplates: [33mtrue[39m,
+  mode: [32m'full'[39m,
+  logLevel: [32m'debug'[39m,
+  cacheDir: [32m'packageData'[39m,
+  outputDir: [32m'analysisArtifacts'[39m,
+  tmpDir: [32m'/tmp/'[39m,
+  z3Path: [32m'/nodetaint/z3/bin/z3'[39m,
+  fresh: [33mtrue[39m,
+  package: [32m'@ash_j1997/ffmpeg-mcp-server@0.7.2'[39m,
+  startIndex: [32m'0'[39m,
+  endIndex: [32m'1'[39m,
+  minNumDeps: [32m'10'[39m,
+  minDepth: [32m'-1'[39m,
+  requireSinkHit: [33mtrue[39m,
+  policies: [32m'object:precise,string:precise,array:precise'[39m
+}
+[32mdebug:[39m The package list bound is "lower" with range: Some(0)-Some(1)
+[32mdebug:[39m The cache directory is: /nodetaint/packageData
+[32mdebug:[39m The output directory is: /nodetaint/analysisArtifacts
+[32mdebug:[39m The tmp directory is: /tmp
+[32mdebug:[39m Fresh flag is set to true
+[32mdebug:[39m Cache flag is set to true
+[32mdebug:[39m Mode is set to full
+[32mdebug:[39m Only-cache-included is set to false
+[32mdebug:[39m Auto-no-instrument: min-num-deps is set to Some(10)
+[32mdebug:[39m Auto-no-instrument: min-depth is set to Some(-1)
+[32mdebug:[39m Taint policies: Some(object:precise,string:precise,array:precise)
+[32mdebug:[39m Require sink hit?: true
+[32mdebug:[39m Fail on output error?: false
+[32mdebug:[39m Fail on non-zero exit?: false
+[32mdebug:[39m Use baseline instead of fuzzer?: false
+[32mdebug:[39m Use object reconstruction during fuzzing?: true
+[32mdebug:[39m Use only strings when fuzzing?: false
+[32mdebug:[39m Use mix fuzzing?: false
+[32mdebug:[39m Restart fuzzer 3 times during analysis: false
+[32mdebug:[39m Convert potential to string first: false
+[32mdebug:[39m Use honeyobjects?: false
+[32mdebug:[39m Use inference for exploit synthesis?: true
+[32mdebug:[39m Use enumerator for exploit synthesis?: true
+[32mdebug:[39m Use enumerator templates for exploit synthesis?: true
+[32mdebug:[39m Use polyglot ACI payload for exploit synthesis?: false
+[32mdebug:[39m Use polyglot ACE payload for exploit synthesis?: false
+[32mdebug:[39m Only consider strings in exploit synthesis?: false
+[32mdebug:[39m Solving time for SMT solver (seconds): 10
+[32minfo:[39m Gathering 1 packages with a lower bound of 0 downloads
+[32minfo:[39m Overwriting existing filtered package list...
+[32minfo:[39m Getting package list...
+[32minfo:[39m Analysis only; analyzing package @ash_j1997/ffmpeg-mcp-server@0.7.2
+[32minfo:[39m Gathering from package list index 0 to 0
+[32minfo:[39m Testing package at index 0: @ash_j1997/ffmpeg-mcp-server@0.7.2
+[32mdebug:[39m Executing 16 tasks...
+[32mdebug:[39m Executing task 1 of 16: downloadCount
+[32mdebug:[39m [Step][downloadCount]: Check download count
+[32mdebug:[39m [Step][downloadCount]: Skipping check because target is 0
+[32mdebug:[39m [Step][downloadCount]: Complete
+[32mdebug:[39m Executing task 2 of 16: setupPackage
+[32mdebug:[39m [Step][setupPackage]: Setup package environment
+[32mdebug:[39m Downloading package https://registry.npmjs.org/@ash_j1997/ffmpeg-mcp-server/-/ffmpeg-mcp-server-0.7.2.tgz...
+[32mdebug:[39m Extracted package @ash_j1997/ffmpeg-mcp-server@0.7.2 from [object Object]
+[32mdebug:[39m Package path is: /nodetaint/packageData/@ash_j1997/ffmpeg-mcp-server/node_modules/@ash_j1997/ffmpeg-mcp-server
+[32mdebug:[39m [Step][setupPackage]: Get and set package version
+[32mdebug:[39m [Step][setupPackage]: Complete
+[32mdebug:[39m Executing task 3 of 16: filterByMain
+[32mdebug:[39m [Step][filterByMain]: Check for main
+[32mdebug:[39m Filter: Manifest has main
+[32mdebug:[39m [Step][filterByMain]: Complete
+[32mdebug:[39m Executing task 4 of 16: filterBrowserAPIs
+[32mdebug:[39m [Step][filterBrowserAPIs]: Ensure no browser APIs are used
+[32mdebug:[39m Filter: Package has APIs: window.,document.
+[32mdebug:[39m [Step][filterBrowserAPIs]: Complete
+[32mdebug:[39m Executing task 5 of 16: filterSinks
+[32mdebug:[39m [Step][filterSinks]: Check for presence of sinks
+[32mdebug:[39m Filter: Package has APIs: child_process,eval(,exec(,execSync(,new Function(,spawn(,spawnSync(,execFile(,execFileSync(,runInNewContext(,runInContext(,runInThisContext(
+[32mdebug:[39m [Step][filterSinks]: Complete
+[32mdebug:[39m Executing task 6 of 16: setupDependencies
+[32mdebug:[39m [Step][setupDependencies]: Setup package dependencies
+[32mdebug:[39m Installing package dependencies: npm i /nodetaint/packageData/@ash_j1997/ffmpeg-mcp-server/node_modules/@ash_j1997/ffmpeg-mcp-server
+[32mdebug:[39m [Step][setupDependencies]: ProcessError(ExitNonZero, 
+> @ash_j1997/ffmpeg-mcp-server@0.7.2 prepare
+> npm run build
+
+
+> @ash_j1997/ffmpeg-mcp-server@0.7.2 build
+> tsc
+
+npm WARN EBADENGINE Unsupported engine {
+npm WARN EBADENGINE   package: '@modelcontextprotocol/sdk@1.32.2',
+npm WARN EBADENGINE   required: { node: '>=18' },
+npm WARN EBADENGINE   current: { node: 'v15.5.0', npm: '7.3.0' }
+npm WARN EBADENGINE }
+npm WARN EBADENGINE Unsupported engine {
+npm WARN EBADENGINE   package: 'typescript@7.0.2',
+npm WARN EBADENGINE   required: { node: '>=16.20.0' },
+npm WARN EBADENGINE   current: { node: 'v15.5.0', npm: '7.3.0' }
+npm WARN EBADENGINE }
+npm WARN EBADENGINE Unsupported engine {
+npm WARN EBADENGINE   package: '@hono/node-server@2.1.11',
+npm WARN EBADENGINE   required: { node: '>=20' },
+npm WARN EBADENGINE   current: { node: 'v15.5.0', npm: '7.3.0' }
+npm WARN EBADENGINE }
+npm WARN EBADENGINE Unsupported engine {
+npm WARN EBADENGINE   package: 'hono@4.13.23',
+npm WARN EBADENGINE   required: { node: '>=16.9.0' },
+npm WARN EBADENGINE   current: { node: 'v15.5.0', npm: '7.3.0' }
+npm WARN EBADENGINE }
+npm WARN EBADENGINE Unsupported engine {
+npm WARN EBADENGINE   package: 'eventsource@3.0.7',
+npm WARN EBADENGINE   required: { node: '>=18.0.0' },
+npm WARN EBADENGINE   current: { node: 'v15.5.0', npm: '7.3.0' }
+npm WARN EBADENGINE }
+npm WARN EBADENGINE Unsupported engine {
+npm WARN EBADENGINE   package: 'eventsource-parser@3.1.1',
+npm WARN EBADENGINE   required: { node: '>=18.0.0' },
+npm WARN EBADENGINE   current: { node: 'v15.5.0', npm: '7.3.0' }
+npm WARN EBADENGINE }
+npm WARN EBADENGINE Unsupported engine {
+npm WARN EBADENGINE   package: 'express@5.3.0',
+npm WARN EBADENGINE   required: { node: '>= 18' },
+npm WARN EBADENGINE   current: { node: 'v15.5.0', npm: '7.3.0' }
+npm WARN EBADENGINE }
+npm WARN EBADENGINE Unsupported engine {
+npm WARN EBADENGINE   package: 'express-rate-limit@8.7.5',
+npm WARN EBADENGINE   required: { node: '>= 16' },
+npm WARN EBADENGINE   current: { node: 'v15.5.0', npm: '7.3.0' }
+npm WARN EBADENGINE }
+npm WARN EBADENGINE Unsupported engine {
+npm WARN EBADENGINE   package: 'pkce-challenge@5.0.2',
+npm WARN EBADENGINE   required: { node: '>=16.20.0' },
+npm WARN EBADENGINE   current: { node: 'v15.5.0', npm: '7.3.0' }
+npm WARN EBADENGINE }
+npm WARN EBADENGINE Unsupported engine {
+npm WARN EBADENGINE   package: 'body-parser@2.4.0',
+npm WARN EBADENGINE   required: { node: '>=18' },
+npm WARN EBADENGINE   current: { node: 'v15.5.0', npm: '7.3.0' }
+npm WARN EBADENGINE }
+npm WARN EBADENGINE Unsupported engine {
+npm WARN EBADENGINE   package: 'content-disposition@2.0.1',
+npm WARN EBADENGINE   required: { node: '>=18' },
+npm WARN EBADENGINE   current: { node: 'v15.5.0', npm: '7.3.0' }
+npm WARN EBADENGINE }
+npm WARN EBADENGINE Unsupported engine {
+npm WARN EBADENGINE   package: 'content-type@2.1.0',
+npm WARN EBADENGINE   required: { node: '>=18' },
+npm WARN EBADENGINE   current: { node: 'v15.5.0', npm: '7.3.0' }
+npm WARN EBADENGINE }
+npm WARN EBADENGINE Unsupported engine {
+npm WARN EBADENGINE   package: 'finalhandler@2.1.1',
+npm WARN EBADENGINE   required: { node: '>= 18.0.0' },
+npm WARN EBADENGINE   current: { node: 'v15.5.0', npm: '7.3.0' }
+npm WARN EBADENGINE }
+npm WARN EBADENGINE Unsupported engine {
+npm WARN EBADENGINE   package: 'merge-descriptors@2.0.0',
+npm WARN EBADENGINE   required: { node: '>=18' },
+npm WARN EBADENGINE   current: { node: 'v15.5.0', npm: '7.3.0' }
+npm WARN EBADENGINE }
+npm WARN EBADENGINE Unsupported engine {
+npm WARN EBADENGINE   package: 'mime-types@3.0.2',
+npm WARN EBADENGINE   required: { node: '>=18' },
+npm WARN EBADENGINE   current: { node: 'v15.5.0', npm: '7.3.0' }
+npm WARN EBADENGINE }
+npm WARN EBADENGINE Unsupported engine {
+npm WARN EBADENGINE   package: 'router@2.3.0',
+npm WARN EBADENGINE   required: { node: '>= 18' },
+npm WARN EBADENGINE   current: { node: 'v15.5.0', npm: '7.3.0' }
+npm WARN EBADENGINE }
+npm WARN EBADENGINE Unsupported engine {
+npm WARN EBADENGINE   package: 'send@1.2.1',
+npm WARN EBADENGINE   required: { node: '>= 18' },
+npm WARN EBADENGINE   current: { node: 'v15.5.0', npm: '7.3.0' }
+npm WARN EBADENGINE }
+npm WARN EBADENGINE Unsupported engine {
+npm WARN EBADENGINE   package: 'serve-static@2.2.1',
+npm WARN EBADENGINE   required: { node: '>= 18' },
+npm WARN EBADENGINE   current: { node: 'v15.5.0', npm: '7.3.0' }
+npm WARN EBADENGINE }
+npm WARN EBADENGINE Unsupported engine {
+npm WARN EBADENGINE   package: 'type-is@2.1.0',
+npm WARN EBADENGINE   required: { node: '>= 18' },
+npm WARN EBADENGINE   current: { node: 'v15.5.0', npm: '7.3.0' }
+npm WARN EBADENGINE }
+npm WARN EBADENGINE Unsupported engine {
+npm WARN EBADENGINE   package: 'negotiator@1.1.0',
+npm WARN EBADENGINE   required: { node: '>=18' },
+npm WARN EBADENGINE   current: { node: 'v15.5.0', npm: '7.3.0' }
+npm WARN EBADENGINE }
+npm WARN EBADENGINE Unsupported engine {
+npm WARN EBADENGINE   package: 'content-type@2.1.0',
+npm WARN EBADENGINE   required: { node: '>=18' },
+npm WARN EBADENGINE   current: { node: 'v15.5.0', npm: '7.3.0' }
+npm WARN EBADENGINE }
+npm WARN EBADENGINE Unsupported engine {
+npm WARN EBADENGINE   package: 'content-type@2.1.0',
+npm WARN EBADENGINE   required: { node: '>=18' },
+npm WARN EBADENGINE   current: { node: 'v15.5.0', npm: '7.3.0' }
+npm WARN EBADENGINE }
+npm WARN EBADENGINE Unsupported engine {
+npm WARN EBADENGINE   package: 'content-type@2.1.0',
+npm WARN EBADENGINE   required: { node: '>=18' },
+npm WARN EBADENGINE   current: { node: 'v15.5.0', npm: '7.3.0' }
+npm WARN EBADENGINE }
+node:internal/process/esm_loader:74
+    internalBinding('errors').triggerUncaughtException(
+                              ^
+
+TypeError [ERR_UNKNOWN_FILE_EXTENSION]: Unknown file extension "" for /nodetaint/packageData/@ash_j1997/ffmpeg-mcp-server/node_modules/@ash_j1997/ffmpeg-mcp-server/node_modules/typescript/bin/tsc
+    at new NodeError (node:internal/errors:278:15)
+    at Loader.defaultGetFormat [as _getFormat] (node:internal/modules/esm/get_format:71:15)
+    at Loader.getFormat (node:internal/modules/esm/loader:102:42)
+    at Loader.getModuleJob (node:internal/modules/esm/loader:231:31)
+    at async Loader.import (node:internal/modules/esm/loader:165:17)
+    at async Object.loadESM (node:internal/process/esm_loader:68:5) {
+  code: 'ERR_UNKNOWN_FILE_EXTENSION'
+}
+npm ERR! code 1
+npm ERR! path /nodetaint/packageData/@ash_j1997/ffmpeg-mcp-server/node_modules/@ash_j1997/ffmpeg-mcp-server
+npm ERR! command failed
+npm ERR! command sh -c tsc
+
+npm ERR! A complete log of this run can be found in:
+npm ERR!     /root/.npm/_logs/2026-12-02T10_19_14_312Z-debug.log
+npm ERR! code 1
+npm ERR! path /nodetaint/packageData/@ash_j1997/ffmpeg-mcp-server/node_modules/@ash_j1997/ffmpeg-mcp-server
+npm ERR! command failed
+npm ERR! command sh -c npm run build
+
+npm ERR! A complete log of this run can be found in:
+npm ERR!     /root/.npm/_logs/2026-12-02T10_19_14_335Z-debug.log
+)
+[32minfo:[39m Stopping pipeline at task setupDependencies
+[32mdebug:[39m Pipeline complete
+[32mdebug:[39m Included package: Pipeline stopped at filterSinks
+[32mdebug:[39m Cleaning Jalangi-generated files at /nodetaint/packageData/@ash_j1997/ffmpeg-mcp-server/node_modules/@ash_j1997/ffmpeg-mcp-server
+[32mdebug:[39m Target count of 1 packages has been met
+[32minfo:[39m List has 1 packages
+[32minfo:[39m Done with analysis
+{"rows":[{"id":"@ash_j1997/ffmpeg-mcp-server","index":0,"version":"0.7.2","downloadCount":"","packagePath":"/nodetaint/packageData/@ash_j1997/ffmpeg-mcp-server/node_modules/@ash_j1997/ffmpeg-mcp-server","hasMain":true,"browserAPIs":[],"sinks":["child_process","exec(","spawn("],"sinksHit":"","entryPoints":"","treeMetadata":"","sinkType":"","synthesisResult":"","candidateExploit":"","exploitResults":"","taskResults":{"downloadCount":{"status":"Continue","time":0},"setupPackage":{"status":"Continue","time":853},"filterByMain":{"status":"Continue","time":0},"filterBrowserAPIs":{"status":"Continue","time":88},"filterSinks":{"status":"Continue","time":416},"setupDependencies":{"status":"Abort","time":12527,"result":{"errorType":"ProcessError","status":"ExitNonZero","output":"\n> @ash_j1997/ffmpeg-mcp-server@0.7.2 prepare\n> npm run build\n\n\n> @ash_j1997/ffmpeg-mcp-server@0.7.2 build\n> tsc\n\nnpm WARN EBADENGINE Unsupported engine {\nnpm WARN EBADENGINE   package: '@modelcontextprotocol/sdk@1.32.2',\nnpm WARN EBADENGINE   required: { node: '>=18' },\nnpm WARN EBADENGINE   current: { node: 'v15.5.0', npm: '7.3.0' }\nnpm WARN EBADENGINE }\nnpm WARN EBADENGINE Unsupported engine {\nnpm WARN EBADENGINE   package: 'typescript@7.0.2',\nnpm WARN EBADENGINE   required: { node: '>=16.20.0' },\nnpm WARN EBADENGINE   current: { node: 'v15.5.0', npm: '7.3.0' }\nnpm WARN EBADENGINE }\nnpm WARN EBADENGINE Unsupported engine {\nnpm WARN EBADENGINE   package: '@hono/node-server@2.1.11',\nnpm WARN EBADENGINE   required: { node: '>=20' },\nnpm WARN EBADENGINE   current: { node: 'v15.5.0', npm: '7.3.0' }\nnpm WARN EBADENGINE }\nnpm WARN EBADENGINE Unsupported engine {\nnpm WARN EBADENGINE   package: 'hono@4.13.23',\nnpm WARN EBADENGINE   required: { node: '>=16.9.0' },\nnpm WARN EBADENGINE   current: { node: 'v15.5.0', npm: '7.3.0' }\nnpm WARN EBADENGINE }\nnpm WARN EBADENGINE Unsupported engine {\nnpm WARN EBADENGINE   package: 'eventsource@3.0.7',\nnpm WARN EBADENGINE   required: { node: '>=18.0.0' },\nnpm WARN EBADENGINE   current: { node: 'v15.5.0', npm: '7.3.0' }\nnpm WARN EBADENGINE }\nnpm WARN EBADENGINE Unsupported engine {\nnpm WARN EBADENGINE   package: 'eventsource-parser@3.1.1',\nnpm WARN EBADENGINE   required: { node: '>=18.0.0' },\nnpm WARN EBADENGINE   current: { node: 'v15.5.0', npm: '7.3.0' }\nnpm WARN EBADENGINE }\nnpm WARN EBADENGINE Unsupported engine {\nnpm WARN EBADENGINE   package: 'express@5.3.0',\nnpm WARN EBADENGINE   required: { node: '>= 18' },\nnpm WARN EBADENGINE   current: { node: 'v15.5.0', npm: '7.3.0' }\nnpm WARN EBADENGINE }\nnpm WARN EBADENGINE Unsupported engine {\nnpm WARN EBADENGINE   package: 'express-rate-limit@8.7.5',\nnpm WARN EBADENGINE   required: { node: '>= 16' },\nnpm WARN EBADENGINE   current: { node: 'v15.5.0', npm: '7.3.0' }\nnpm WARN EBADENGINE }\nnpm WARN EBADENGINE Unsupported engine {\nnpm WARN EBADENGINE   package: 'pkce-challenge@5.0.2',\nnpm WARN EBADENGINE   required: { node: '>=16.20.0' },\nnpm WARN EBADENGINE   current: { node: 'v15.5.0', npm: '7.3.0' }\nnpm WARN EBADENGINE }\nnpm WARN EBADENGINE Unsupported engine {\nnpm WARN EBADENGINE   package: 'body-parser@2.4.0',\nnpm WARN EBADENGINE   required: { node: '>=18' },\nnpm WARN EBADENGINE   current: { node: 'v15.5.0', npm: '7.3.0' }\nnpm WARN EBADENGINE }\nnpm WARN EBADENGINE Unsupported engine {\nnpm WARN EBADENGINE   package: 'content-disposition@2.0.1',\nnpm WARN EBADENGINE   required: { node: '>=18' },\nnpm WARN EBADENGINE   current: { node: 'v15.5.0', npm: '7.3.0' }\nnpm WARN EBADENGINE }\nnpm WARN EBADENGINE Unsupported engine {\nnpm WARN EBADENGINE   package: 'content-type@2.1.0',\nnpm WARN EBADENGINE   required: { node: '>=18' },\nnpm WARN EBADENGINE   current: { node: 'v15.5.0', npm: '7.3.0' }\nnpm WARN EBADENGINE }\nnpm WARN EBADENGINE Unsupported engine {\nnpm WARN EBADENGINE   package: 'finalhandler@2.1.1',\nnpm WARN EBADENGINE   required: { node: '>= 18.0.0' },\nnpm WARN EBADENGINE   current: { node: 'v15.5.0', npm: '7.3.0' }\nnpm WARN EBADENGINE }\nnpm WARN EBADENGINE Unsupported engine {\nnpm WARN EBADENGINE   package: 'merge-descriptors@2.0.0',\nnpm WARN EBADENGINE   required: { node: '>=18' },\nnpm WARN EBADENGINE   current: { node: 'v15.5.0', npm: '7.3.0' }\nnpm WARN EBADENGINE }\nnpm WARN EBADENGINE Unsupported engine {\nnpm WARN EBADENGINE   package: 'mime-types@3.0.2',\nnpm WARN EBADENGINE   required: { node: '>=18' },\nnpm WARN EBADENGINE   current: { node: 'v15.5.0', npm: '7.3.0' }\nnpm WARN EBADENGINE }\nnpm WARN EBADENGINE Unsupported engine {\nnpm WARN EBADENGINE   package: 'router@2.3.0',\nnpm WARN EBADENGINE   required: { node: '>= 18' },\nnpm WARN EBADENGINE   current: { node: 'v15.5.0', npm: '7.3.0' }\nnpm WARN EBADENGINE }\nnpm WARN EBADENGINE Unsupported engine {\nnpm WARN EBADENGINE   package: 'send@1.2.1',\nnpm WARN EBADENGINE   required: { node: '>= 18' },\nnpm WARN EBADENGINE   current: { node: 'v15.5.0', npm: '7.3.0' }\nnpm WARN EBADENGINE }\nnpm WARN EBADENGINE Unsupported engine {\nnpm WARN EBADENGINE   package: 'serve-static@2.2.1',\nnpm WARN EBADENGINE   required: { node: '>= 18' },\nnpm WARN EBADENGINE   current: { node: 'v15.5.0', npm: '7.3.0' }\nnpm WARN EBADENGINE }\nnpm WARN EBADENGINE Unsupported engine {\nnpm WARN EBADENGINE   package: 'type-is@2.1.0',\nnpm WARN EBADENGINE   required: { node: '>= 18' },\nnpm WARN EBADENGINE   current: { node: 'v15.5.0', npm: '7.3.0' }\nnpm WARN EBADENGINE }\nnpm WARN EBADENGINE Unsupported engine {\nnpm WARN EBADENGINE   package: 'negotiator@1.1.0',\nnpm WARN EBADENGINE   required: { node: '>=18' },\nnpm WARN EBADENGINE   current: { node: 'v15.5.0', npm: '7.3.0' }\nnpm WARN EBADENGINE }\nnpm WARN EBADENGINE Unsupported engine {\nnpm WARN EBADENGINE   package: 'content-type@2.1.0',\nnpm WARN EBADENGINE   required: { node: '>=18' },\nnpm WARN EBADENGINE   current: { node: 'v15.5.0', npm: '7.3.0' }\nnpm WARN EBADENGINE }\nnpm WARN EBADENGINE Unsupported engine {\nnpm WARN EBADENGINE   package: 'content-type@2.1.0',\nnpm WARN EBADENGINE   required: { node: '>=18' },\nnpm WARN EBADENGINE   current: { node: 'v15.5.0', npm: '7.3.0' }\nnpm WARN EBADENGINE }\nnpm WARN EBADENGINE Unsupported engine {\nnpm WARN EBADENGINE   package: 'content-type@2.1.0',\nnpm WARN EBADENGINE   required: { node: '>=18' },\nnpm WARN EBADENGINE   current: { node: 'v15.5.0', npm: '7.3.0' }\nnpm WARN EBADENGINE }\nnode:internal/process/esm_loader:74\n    internalBinding('errors').triggerUncaughtException(\n                              ^\n\nTypeError [ERR_UNKNOWN_FILE_EXTENSION]: Unknown file extension \"\" for /nodetaint/packageData/@ash_j1997/ffmpeg-mcp-server/node_modules/@ash_j1997/ffmpeg-mcp-server/node_modules/typescript/bin/tsc\n    at new NodeError (node:internal/errors:278:15)\n    at Loader.defaultGetFormat [as _getFormat] (node:internal/modules/esm/get_format:71:15)\n    at Loader.getFormat (node:internal/modules/esm/loader:102:42)\n    at Loader.getModuleJob (node:internal/modules/esm/loader:231:31)\n    at async Loader.import (node:internal/modules/esm/loader:165:17)\n    at async Object.loadESM (node:internal/process/esm_loader:68:5) {\n  code: 'ERR_UNKNOWN_FILE_EXTENSION'\n}\nnpm ERR! code 1\nnpm ERR! path /nodetaint/packageData/@ash_j1997/ffmpeg-mcp-server/node_modules/@ash_j1997/ffmpeg-mcp-server\nnpm ERR! command failed\nnpm ERR! command sh -c tsc\n\nnpm ERR! A complete log of this run can be found in:\nnpm ERR!     /root/.npm/_logs/2026-12-02T10_19_14_312Z-debug.log\nnpm ERR! code 1\nnpm ERR! path /nodetaint/packageData/@ash_j1997/ffmpeg-mcp-server/node_modules/@ash_j1997/ffmpeg-mcp-server\nnpm ERR! command failed\nnpm ERR! command sh -c npm run build\n\nnpm ERR! A complete log of this run can be found in:\nnpm ERR!     /root/.npm/_logs/2026-12-02T10_19_14_335Z-debug.log\n"}}}}]}

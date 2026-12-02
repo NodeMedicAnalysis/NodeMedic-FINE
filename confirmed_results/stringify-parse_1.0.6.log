@@ -1,0 +1,150 @@
+WARNING: The requested image's platform (linux/amd64) does not match the detected host platform (linux/arm64/v8) and no specific platform was requested
+[32mdebug:[39m The log level is set to debug
+[32mdebug:[39m The raw options were:
+[32mdebug:[39m {
+  cache: [33mtrue[39m,
+  inference: [33mtrue[39m,
+  enumerator: [33mtrue[39m,
+  enumeratorTemplates: [33mtrue[39m,
+  mode: [32m'full'[39m,
+  logLevel: [32m'debug'[39m,
+  cacheDir: [32m'packageData'[39m,
+  outputDir: [32m'analysisArtifacts'[39m,
+  tmpDir: [32m'/tmp/'[39m,
+  z3Path: [32m'/nodetaint/z3/bin/z3'[39m,
+  fresh: [33mtrue[39m,
+  package: [32m'stringify-parse@1.0.6'[39m,
+  startIndex: [32m'0'[39m,
+  endIndex: [32m'1'[39m,
+  minNumDeps: [32m'10'[39m,
+  minDepth: [32m'-1'[39m,
+  requireSinkHit: [33mtrue[39m,
+  policies: [32m'object:precise,string:precise,array:precise'[39m
+}
+[32mdebug:[39m The package list bound is "lower" with range: Some(0)-Some(1)
+[32mdebug:[39m The cache directory is: /nodetaint/packageData
+[32mdebug:[39m The output directory is: /nodetaint/analysisArtifacts
+[32mdebug:[39m The tmp directory is: /tmp
+[32mdebug:[39m Fresh flag is set to true
+[32mdebug:[39m Cache flag is set to true
+[32mdebug:[39m Mode is set to full
+[32mdebug:[39m Only-cache-included is set to false
+[32mdebug:[39m Auto-no-instrument: min-num-deps is set to Some(10)
+[32mdebug:[39m Auto-no-instrument: min-depth is set to Some(-1)
+[32mdebug:[39m Taint policies: Some(object:precise,string:precise,array:precise)
+[32mdebug:[39m Require sink hit?: true
+[32mdebug:[39m Fail on output error?: false
+[32mdebug:[39m Fail on non-zero exit?: false
+[32mdebug:[39m Use baseline instead of fuzzer?: false
+[32mdebug:[39m Use object reconstruction during fuzzing?: true
+[32mdebug:[39m Use only strings when fuzzing?: false
+[32mdebug:[39m Use mix fuzzing?: false
+[32mdebug:[39m Restart fuzzer 3 times during analysis: false
+[32mdebug:[39m Convert potential to string first: false
+[32mdebug:[39m Use honeyobjects?: false
+[32mdebug:[39m Use inference for exploit synthesis?: true
+[32mdebug:[39m Use enumerator for exploit synthesis?: true
+[32mdebug:[39m Use enumerator templates for exploit synthesis?: true
+[32mdebug:[39m Use polyglot ACI payload for exploit synthesis?: false
+[32mdebug:[39m Use polyglot ACE payload for exploit synthesis?: false
+[32mdebug:[39m Only consider strings in exploit synthesis?: false
+[32mdebug:[39m Solving time for SMT solver (seconds): 10
+[32minfo:[39m Gathering 1 packages with a lower bound of 0 downloads
+[32minfo:[39m Overwriting existing filtered package list...
+[32minfo:[39m Getting package list...
+[32minfo:[39m Analysis only; analyzing package stringify-parse@1.0.6
+[32minfo:[39m Gathering from package list index 0 to 0
+[32minfo:[39m Testing package at index 0: stringify-parse@1.0.6
+[32mdebug:[39m Executing 16 tasks...
+[32mdebug:[39m Executing task 1 of 16: downloadCount
+[32mdebug:[39m [Step][downloadCount]: Check download count
+[32mdebug:[39m [Step][downloadCount]: Skipping check because target is 0
+[32mdebug:[39m [Step][downloadCount]: Complete
+[32mdebug:[39m Executing task 2 of 16: setupPackage
+[32mdebug:[39m [Step][setupPackage]: Setup package environment
+[32mdebug:[39m Downloading package https://registry.npmjs.org/stringify-parse/-/stringify-parse-1.0.6.tgz...
+[32mdebug:[39m Extracted package stringify-parse@1.0.6 from [object Object]
+[32mdebug:[39m Package path is: /nodetaint/packageData/stringify-parse/node_modules/stringify-parse
+[32mdebug:[39m [Step][setupPackage]: Get and set package version
+[32mdebug:[39m [Step][setupPackage]: Complete
+[32mdebug:[39m Executing task 3 of 16: filterByMain
+[32mdebug:[39m [Step][filterByMain]: Check for main
+[32mdebug:[39m Filter: Manifest has main
+[32mdebug:[39m [Step][filterByMain]: Complete
+[32mdebug:[39m Executing task 4 of 16: filterBrowserAPIs
+[32mdebug:[39m [Step][filterBrowserAPIs]: Ensure no browser APIs are used
+[32mdebug:[39m Filter: Package has APIs: window.,document.
+[32mdebug:[39m [Step][filterBrowserAPIs]: Complete
+[32mdebug:[39m Executing task 5 of 16: filterSinks
+[32mdebug:[39m [Step][filterSinks]: Check for presence of sinks
+[32mdebug:[39m Filter: Package has APIs: child_process,eval(,exec(,execSync(,new Function(,spawn(,spawnSync(,execFile(,execFileSync(,runInNewContext(,runInContext(,runInThisContext(
+[32mdebug:[39m [Step][filterSinks]: Complete
+[32mdebug:[39m Executing task 6 of 16: setupDependencies
+[32mdebug:[39m [Step][setupDependencies]: Setup package dependencies
+[32mdebug:[39m Installing package dependencies: npm i /nodetaint/packageData/stringify-parse/node_modules/stringify-parse
+[32mdebug:[39m [Step][setupDependencies]: Complete
+[32mdebug:[39m Executing task 7 of 16: getEntryPoints
+[32mdebug:[39m [Step][getEntryPoints]: Get package entry points
+[32mdebug:[39m Running getEntryPoints driver: node /tmp/tmp-stringify-parse.js
+[32mdebug:[39m [Step][getEntryPoints]: Complete
+[32mdebug:[39m Executing task 8 of 16: annotateNoInstrument
+[32mdebug:[39m [Step][annotateNoInstrument]: Annotate no-instrument
+[32mdebug:[39m The package has 25 dependencies. Unique: 25
+[32mdebug:[39m Package size: 1329222 bytes
+[32mdebug:[39m Dependency tree depth: 5
+[32mdebug:[39m Package lines: 34823
+[32mdebug:[39m Removing existing no-instrument headers
+[32mdebug:[39m Heuristic satisfied; adding no-instrument header
+[32mdebug:[39m [Step][annotateNoInstrument]: Complete
+[32mdebug:[39m Executing task 9 of 16: runJalangiBabel
+[32mdebug:[39m [Step][runJalangiBabel]: Setup Jalangi2-babel package driver
+[32mdebug:[39m [Step][runJalangiBabel]: Run Jalangi2-babel package driver
+[32mdebug:[39m [Step][runJalangiBabel]: Sinks found: execSync,eval,spawn
+[32mdebug:[39m [Step][runJalangiBabel]: Complete
+[32mdebug:[39m Executing task 10 of 16: runNonInstrumented
+[32mdebug:[39m [Step][runNonInstrumented]: Setup non-instrumented package driver
+[32mdebug:[39m Generating driver...
+[32mdebug:[39m [Step][runNonInstrumented]: Run non-instrumented package driver
+[32mdebug:[39m Running non-instrumentation step: node /nodetaint/analysisArtifacts/run-stringify-parse-non-inst.js
+[32mdebug:[39m [Step][runNonInstrumented]: Complete
+[32mdebug:[39m Executing task 11 of 16: runInstrumented
+[32mdebug:[39m [Step][runInstrumented]: Setup instrumented package driver
+[32mdebug:[39m Generating driver...
+[32mdebug:[39m [Step][runInstrumented]: Run instrumented package driver
+[32mdebug:[39m Running analysis: node /nodetaint/lib/jalangi2-babel/src/js/commands/jalangi.js --inlineIID --inlineSource --analysis /nodetaint/src/rewrite.js /nodetaint/analysisArtifacts/run-stringify-parse.js log_level=error taint_paths=true taint_paths_json=true policies=object:precise,string:precise,array:precise
+Last tried seeds: [ {"id":"","types":["String","Number","Function","Boolean","Array","Bigint","Symbol","Null","Undefined","Date","RegExp","Object"],"structure":{"parse":{"types":["String","Number","Function","Boolean","Array","Bigint","Symbol","Null","Undefined","Date","RegExp","Object"],"structure":{},"concrete":null,"weights":[0.45045045045045057,0.04504504504504506,0.04504504504504506,0.13513513513513517,0.09009009009009011,0.004504504504504506,0.004504504504504506,0.02252252252252253,0.09009009009009011,0.013513513513513518,0.009009009009009012,0.09009009009009011],"sampled":[1,1,1,1,1,1,1,1,1,1,1,1],"reward":[0.45045045045045057,0.04504504504504506,0.04504504504504506,0.13513513513513517,0.09009009009009011,0.004504504504504506,0.004504504504504506,0.02252252252252253,0.09009009009009011,0.013513513513513518,0.009009009009009012,0.09009009009009011]},"t1":{"types":["String","Number","Function","Boolean","Array","Bigint","Symbol","Null","Undefined","Date","RegExp","Object"],"structure":{},"concrete":null,"weights":[0.45045045045045057,0.04504504504504506,0.04504504504504506,0.13513513513513517,0.09009009009009011,0.004504504504504506,0.004504504504504506,0.02252252252252253,0.09009009009009011,0.013513513513513518,0.009009009009009012,0.09009009009009011],"sampled":[1,1,1,1,1,1,1,1,1,1,1,1],"reward":[0.45045045045045057,0.04504504504504506,0.04504504504504506,0.13513513513513517,0.09009009009009011,0.004504504504504506,0.004504504504504506,0.02252252252252253,0.09009009009009011,0.013513513513513518,0.009009009009009012,0.09009009009009011]},"save_results":{"types":["String","Number","Function","Boolean","Array","Bigint","Symbol","Null","Undefined","Date","RegExp","Object"],"structure":{},"concrete":null,"weights":[0.45045045045045057,0.04504504504504506,0.04504504504504506,0.13513513513513517,0.09009009009009011,0.004504504504504506,0.004504504504504506,0.02252252252252253,0.09009009009009011,0.013513513513513518,0.009009009009009012,0.09009009009009011],"sampled":[1,1,1,1,1,1,1,1,1,1,1,1],"reward":[0.45045045045045057,0.04504504504504506,0.04504504504504506,0.13513513513513517,0.09009009009009011,0.004504504504504506,0.004504504504504506,0.02252252252252253,0.09009009009009011,0.013513513513513518,0.009009009009009012,0.09009009009009011]},"abrupt":{"types":["String","Number","Function","Boolean","Array","Bigint","Symbol","Null","Undefined","Date","RegExp","Object"],"structure":{},"concrete":null,"weights":[0.45045045045045057,0.04504504504504506,0.04504504504504506,0.13513513513513517,0.09009009009009011,0.004504504504504506,0.004504504504504506,0.02252252252252253,0.09009009009009011,0.013513513513513518,0.009009009009009012,0.09009009009009011],"sampled":[1,1,1,1,1,1,1,1,1,1,1,1],"reward":[0.45045045045045057,0.04504504504504506,0.04504504504504506,0.13513513513513517,0.09009009009009011,0.004504504504504506,0.004504504504504506,0.02252252252252253,0.09009009009009011,0.013513513513513518,0.009009009009009012,0.09009009009009011]}},"constraints":[],"concrete":null,"weights":[0.20486765549455052,0.014340735884618537,0.10243382774727526,0.12804228468409407,0.0010243382774727525,0.00010243382774727526,0.00005121691387363763,0.0010243382774727525,0.006146029664836516,0.000040973531098910105,0.00005121691387363763,0.5418749487830862],"sampled":[1,1,1,1,1,1,1,1,1,1,1,2],"reward":[0.20486765549455052,0.014340735884618537,0.10243382774727526,0.12804228468409407,0.0010243382774727525,0.00010243382774727526,0.00005121691387363763,0.0010243382774727525,0.006146029664836516,0.000040973531098910105,0.00005121691387363763,13.541874948783086]} ]
+Vulnerable entrypoint: 1
+Found the following input that causes a flow: [ '{}' ]
+Max coverage found: 13
+[32mdebug:[39m Running 2nd stage analysis: node /nodetaint/lib/jalangi2-babel/src/js/commands/jalangi.js --inlineIID --inlineSource --analysis /nodetaint/src/rewrite.js /nodetaint/analysisArtifacts/run-stringify-parse2.js log_level=error taint_paths=true taint_paths_json=true policies=object:precise,string:precise,array:precise
+You have to taint argument number 0 of the vulnerable entrypoint
+[32mdebug:[39m Taint path JSON output moved from /nodetaint/taint_0.json to /nodetaint/analysisArtifacts/taint_0.json
+[32mdebug:[39m Taint path PDF output moved from /nodetaint/taint_0.pdf to /nodetaint/analysisArtifacts/taint_0.pdf
+[32mdebug:[39m [Step][runInstrumented]: Complete
+[32mdebug:[39m Executing task 12 of 16: setSinkType
+[32mdebug:[39m [Step][setSinkType]: Checking taint output for vulnerable sinks
+[32mdebug:[39m [Step][setSinkType]: Complete
+[32mdebug:[39m Executing task 13 of 16: trivialExploit
+[32mdebug:[39m [Step][trivialExploit]: Generating trivial exploit
+[32mdebug:[39m [Step][trivialExploit]: Complete
+[32mdebug:[39m Executing task 14 of 16: checkExploit
+[32mdebug:[39m [Step][checkExploit]: Checking generated exploit to confirm vulnerability
+[32mdebug:[39m Checking exploit with cmd: node /nodetaint/analysisArtifacts/poc0.js
+[32mdebug:[39m [Step][checkExploit]: Complete
+[32mdebug:[39m Executing task 15 of 16: smt
+[32mdebug:[39m [Step][smt]: Running inference and synthesis to generate exploit
+[32mdebug:[39m Running inference and synthesis: python3 -m src.main --prov=/nodetaint/analysisArtifacts/taint_0.json --concretize --solving-time=10 --allow-unsound --use-inference --use-enumerator --use-enumerator-templates
+[32mdebug:[39m [Step][smt]: Complete
+[32mdebug:[39m Executing task 16 of 16: checkExploit
+[32mdebug:[39m [Step][checkExploit]: Checking generated exploit to confirm vulnerability
+[32mdebug:[39m Checking exploit with cmd: node /nodetaint/analysisArtifacts/poc0.js
+[32minfo:[39m 	Exploit(s) found for functions: parse
+[32mdebug:[39m [Step][checkExploit]: Complete
+[32minfo:[39m Stopping pipeline at task checkExploit
+[32mdebug:[39m Pipeline complete
+[32mdebug:[39m Included package: Pipeline stopped at smt
+[32mdebug:[39m Cleaning Jalangi-generated files at /nodetaint/packageData/stringify-parse/node_modules/stringify-parse
+[32mdebug:[39m Target count of 1 packages has been met
+[32minfo:[39m List has 1 packages
+[32minfo:[39m Done with analysis
+{"rows":[{"id":"stringify-parse","index":0,"version":"1.0.6","downloadCount":"","packagePath":"/nodetaint/packageData/stringify-parse/node_modules/stringify-parse","hasMain":true,"browserAPIs":[],"sinks":["eval("],"sinksHit":["execSync","eval","spawn"],"entryPoints":[{"functionName":"stringify","numArguments":3,"isMethod":true,"isConstructor":true,"fromConstructor":false},{"functionName":"parse","numArguments":1,"isMethod":true,"isConstructor":true,"fromConstructor":false}],"treeMetadata":{"numDeps":25,"numUniqueDeps":25,"packageSize":1329222,"treeDepth":5,"lineCount":34823},"sinkType":"eval","synthesisResult":{"smt_statement":"(declare-fun SymbolicInput_645c48a0 () String)\n(assert (str.contains (str.++ \"(\" SymbolicInput_645c48a0 \")\")\n              (str.++ \"(\" \"global.CTF()\" \")\" \"//\")))\n\n(check-sat)\n(get-model)","smt_solution":{"645c48a0":"global.CTF())//"},"solving_time_sec":0.0530400276184082,"abstract_value":{"id":"645c48a0","types":["Bot"],"structure":{},"constraints":[],"concrete":"global.CTF())//"},"concretized":"global.CTF())//"},"candidateExploit":"global.CTF())//","exploitResults":[{"exploitFunction":"parse","exploitString":"\"global.CTF())//\""}],"taskResults":{"downloadCount":{"status":"Continue","time":0},"setupPackage":{"status":"Continue","time":432},"filterByMain":{"status":"Continue","time":0},"filterBrowserAPIs":{"status":"Continue","time":78},"filterSinks":{"status":"Continue","time":354},"setupDependencies":{"status":"Continue","time":1356},"getEntryPoints":{"status":"Continue","time":178},"annotateNoInstrument":{"status":"Continue","time":1433},"runJalangiBabel":{"status":"Continue","time":641},"runNonInstrumented":{"status":"Continue","time":204},"runInstrumented":{"status":"Continue","time":6583},"setSinkType":{"status":"Continue","time":1},"trivialExploit":{"status":"Continue","time":0},"checkExploit":{"status":"Continue","time":5181},"smt":{"status":"Continue","time":710}}}]}
